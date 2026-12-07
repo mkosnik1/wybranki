@@ -1,0 +1,52 @@
+[
+  {
+    "id": "romans",
+    "name": "Romans",
+    "description": "Uczucia, zauroczenia i relacje, które wymykają się dworskiej etykiecie."
+  },
+  {
+    "id": "intryga",
+    "name": "Intryga",
+    "description": "Sekretne sojusze, zakulisowe rozmowy i gra o wpływy."
+  },
+  {
+    "id": "zdrada",
+    "name": "Zdrada",
+    "description": "Złamane obietnice i lojalność wystawiona na próbę."
+  },
+  {
+    "id": "ambicja",
+    "name": "Ambicja",
+    "description": "Pragnienie awansu, uznania lub miejsca blisko tronu."
+  },
+  {
+    "id": "rodzina",
+    "name": "Rodzina",
+    "description": "Więzy krwi, oczekiwania bliskich i rodzinne zobowiązania."
+  },
+  {
+    "id": "sekret",
+    "name": "Sekret",
+    "description": "Ukryta tożsamość, przemilczana przeszłość lub niewygodna prawda."
+  },
+  {
+    "id": "rywalizacja",
+    "name": "Rywalizacja",
+    "description": "Konkurencja o uwagę, pozycję i zwycięstwo w Eliminacjach."
+  },
+  {
+    "id": "bunt",
+    "name": "Bunt",
+    "description": "Sprzeciw wobec zasad pałacu i nierówności społecznych."
+  },
+  {
+    "id": "przyjazn",
+    "name": "Przyjaźń",
+    "description": "Zaufanie, wsparcie i relacje budowane ponad podziałami."
+  },
+  {
+    "id": "obowiazek",
+    "name": "Obowiązek",
+    "description": "Służba, honor i trudny wybór między sobą a powinnością."
+  }
+]

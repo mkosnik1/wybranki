@@ -1,0 +1,50 @@
+[
+  {
+    "id": "presja-rodzinna",
+    "name": "Presja rodzinna",
+    "description": "Oczekiwania bliskich mogą ograniczać samodzielność postaci. Rodzina wywiera nacisk na wybór relacji, przyszłości lub sposobu reprezentowania rodu.",
+    "example": "Warunkiem dalszego wsparcia jest przyjęcie sojuszu, którego postać nie chce."
+  },
+  {
+    "id": "manipulacja",
+    "name": "Manipulacja emocjonalna",
+    "description": "Relacja obejmuje celowe wpływanie na emocje lub decyzje drugiej osoby. Może pojawić się wzbudzanie winy, uzależnianie wsparcia od posłuszeństwa albo zatajenie ważnej prawdy.",
+    "example": "Mentorka przekonuje podopieczną, że odmowa będzie dowodem niewdzięczności."
+  },
+  {
+    "id": "szantaz",
+    "name": "Szantaż",
+    "description": "Ktoś wymusza działanie, grożąc ujawnieniem sekretu lub inną szkodą. Postać musi mierzyć się z presją i ryzykiem konsekwencji odmowy.",
+    "example": "Ujawnienie listu ma być ceną za odrzucenie cudzej propozycji."
+  },
+  {
+    "id": "grozby",
+    "name": "Groźby i zastraszanie",
+    "description": "Wątek zawiera zastraszanie lub zapowiedź krzywdy. Może dotyczyć bezpieczeństwa postaci, jej bliskich, reputacji lub pozycji na dworze.",
+    "example": "Dawny przełożony grozi odwetem, jeśli postać opowie o jego działaniach."
+  },
+  {
+    "id": "zaloba",
+    "name": "Żałoba i utrata bliskiej osoby",
+    "description": "Historia odnosi się do śmierci bliskiej osoby i emocji po stracie. Może dotyczyć wspomnień, tęsknoty, poczucia winy lub trudności w budowaniu nowych relacji.",
+    "example": "Mentorka przenosi niespełnione nadzieje zmarłej siostry na swoją podopieczną."
+  },
+  {
+    "id": "odrzucenie",
+    "name": "Odrzucenie uczuciowe",
+    "description": "Relacja może obejmować nieodwzajemnione uczucia, rozstanie lub odmowę bliskości. W centrum wątku pojawiają się rozczarowanie i radzenie sobie z niespełnionymi oczekiwaniami.",
+    "example": "Dawna partnerka wraca na dwór, ale nie chce odnawiać związku."
+  },
+  {
+    "id": "nierownosci",
+    "name": "Dyskryminacja klasowa",
+    "description": "Postać doświadcza uprzedzeń lub nierównego traktowania z powodu pochodzenia i statusu społecznego. Wątek może zawierać wykluczenie, poniżające uwagi i ograniczanie dostępu do przywilejów.",
+    "example": "Kandydatce odmawia się miejsca przy stole ze względu na jej pochodzenie."
+  },
+  {
+    "id": "przemoc",
+    "name": "Przemoc fizyczna w tle",
+    "description": "Opis przeszłości lub fabularnego tła odnosi się do fizycznego skrzywdzenia kogoś. Samo oznaczenie nie oznacza zgody na odgrywanie przemocy ani kontakt fizyczny podczas gry.",
+    "example": "Była dowódczyni próbuje wyjaśnić brutalny incydent w pałacowej straży."
+  }
+]
